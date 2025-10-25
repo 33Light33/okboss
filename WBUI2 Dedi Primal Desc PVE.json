@@ -1,0 +1,91 @@
+{
+	"WBUI2":
+	{
+		"settings":
+		{
+			"openbutton": 0,
+			"hideicon": false,
+			"hideiconafter": 1,
+			"iconurl": "",
+			"disableicontext": false,
+			"iconposition": 1,
+			"icontextcolor": 0,
+			"openonstart": true,
+			"openonstartonlynewplayers": false,
+			"updateinterval": 12
+		},
+		"tabs": [
+			{
+				"layout": 2,
+				"buttontext": "<TextStyle.Red> Welcome </>",
+				"imageurl": "https://images5.alphacoders.com/740/740577.png",
+				"content": [
+					{
+						"title": "<TextStyle.Blue> Welcome On Light's servers </>",
+						"text": "\r\n\r\nHi, all Community has been a close-knit community of gamers since January 2016. 1 Owner 4 Admins to help you ingame and on discord. System ticket on discord.\r\n\r\n\r\n\r\n          1. F1 to open this menu.\r\n          2. Shop & Kits in F2, for console players go tab shop.\r\n          3. Join the discord for all details - infos - news.\r\n          4. Link Donate to buy points.\r\n          5. To find dinos go in your inventory/map/open finder.\r\n"
+					},
+					{
+						"title": "<TextStyle.Blue> Settings </>",
+						"text": "\r\n\r\n          ● XP: x10, Harvest: x100, Taming: x20\r\n          ● Breed x10, Gestation: x10, Egg Hatch: x10\r\n          ● Player Level: 100\r\n          ● Level Wild 300\r\n          ● Keep all your Stuff on Death with (Death Inventory Keeper)\r\n"
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "<TextStyle.Red> Rules </>",
+				"imageurl": "https://i.imgur.com/YqOg6z4.jpg",
+				"content": [
+					{
+						"title": "<TextStyle.Blue> Rules </>",
+						"text": "\r\n\r\n\r\n\r\n\r\n1. Do not undermesh, glitch, exploit, insults, racism, abuse or cheat.\r\n2. Forbidden to spam foundations to excess. (This applies to all structures). 9 Platforms ocean per tribe.\r\n3. Don't build too close to another base.\r\n4. Generated boss dinos are 'FORBIDDEN' in other players' bases. if I have a report with proof its a ban.\r\n5. Your inventory will not be replaced if it is lost. As such please make BPs of any items, clone all your tames and soultrap them.\r\n6. Pick up your trap after taming.\r\n7. Don’t use Ark Data to transfert your dinos and stuffs between cluster. NO REFUND.\r\n8. Forbidden on setting up a personal store Sell or Give Items/dinos  ...  Rip structures.\r\n9. Dont unlock ULT Tekplot for players Rip structures.\r\n10. Put a dino tracker inside your dinos to recover them if they disappear on the map or in the mesh I won't join for that anymore. "
+					}
+				]
+			},
+			{
+				"layout": 3,
+				"buttontext": "<TextStyle.Red> SHOP </>",
+				"imageurl": "https://i.imgur.com/zDVrnF1.jpg",
+				"content": [
+					{
+						"title": "<TextStyle.Blue> SHOP </>",
+						"text": "\r\nShop for console players, you have all codes to buy kits&Dinos.\r\nEvery 20 minutes, you have a message in the global chat with your amount of points.\r\n\r\n     Starter kit (3 free): /kit 01\r\n\r\n     How buy kit. Example Kit UltimateTekPlot\r\n     /buykit 04 1 after do /kit 04 to have it in your inventory. \r\n\r\n\r\n\r\n\r\n     Command : /buy 'ID'\r\n     Example : /buy Volca21   you buy a Volcanic Tapejara\r\n\r\nAncien - Alpha - Divine cost 1000 points\r\nDevilsh cost 1500 points\r\nElectric - Hydra - Volvanic - Celestial cost 2000 points\r\nAbyssal cost 2500 points\r\nFairy - Shadow cost 3000 points\r\nLegendary - Mythic  cost 4000 points\r\nDemonic - Angelic - Bionic - Infected cost 5000 points\r\nTier 5 cost 6000 points\r\nSpirit - Chaos - Warden - Tier Boss cost 8000 points\r\nAscension Tier cost 10000 points\r\n"
+					},
+					{
+						"title": "<TextStyle.Blue> ID KITS </>",
+						"text": "\r\n                       Kits                                                       Prices\r\n\r\n   ● ID 01 - Kit Starter - 3free               ➢➢➢       100 Points\r\n   ● ID 02 - Kit Farming - All Bench      ➢➢➢       300 Points\r\n   ● ID 03 - kit TekPlot - 5 TekPlots     ➢➢➢      2000 Points\r\n   ● ID 04 - kit Ultimate TekPlot - 1      ➢➢➢     3000 Points\r\n   ● ID 05 - kit Taming - 50 arrows       ➢➢➢      1000 Points\r\n   ● ID 06 - Kit Seed Tier1 -                    ➢➢➢       500 Points\r\n   ● ID 07 - Kit Seed Tier2 -                    ➢➢➢       600 Points\r\n   ● ID 08 - Kit Seed Tier3 -                    ➢➢➢       700 Points\r\n   ● ID 09 - Kit Seed Tier4 -                    ➢➢➢       800 Points\r\n   ● ID 10 - Kit Seed Tier5 -                    ➢➢➢       900 Points\r\n   ● ID 11 - Kit Boss Tier - rare seed     ➢➢➢     3000 Points\r\n   ● ID 12 - Kit Kibbles Primal -             ➢➢➢     2500 Points\r\n   ● ID 13 - Kit Kibbles Descended -      ➢➢➢     2500 Points\r\n"
+					},
+					{
+						"title": "<TextStyle.Blue> ID DINOS </>",
+						"text": "                        Dinos                                                   \r\n\r\n   ● ID Alpha01 - Alpha Allo                                                                   \r\n   ● ID Alpha02 - Alpha Ankylo                                 \r\n   ● ID Alpha03 - Alpha Argentavis                          \r\n   ● ID Alpha04 - Alpha Arthropluera                        \r\n   ● ID Alpha05 - Alpha Baryonyx                              \r\n   ● ID Alpha06 - Alpha Brontosaurus                           \r\n   ● ID Alpha07 - Alpha Carno                         \r\n   ● ID Alpha08 - Alpha Castoroides                         \r\n   ● ID Alpha09 - Alpha Chalico                          \r\n   ● ID Alpha10 - Alpha Direbear                           \r\n   ● ID Alpha11 - Alpha Direwolf                           \r\n   ● ID Alpha12 - Alpha Doedicurus                           \r\n   ● ID Alpha13 - Alpha Frog                        \r\n   ● ID Alpha14 - Alpha Gallimimus                           \r\n   ● ID Alpha15 - Alpha Giganto\r\n   ● ID Alpha16 - Alpha Iguanodon\r\n   ● ID Alpha17 - Alpha Kaprosuchus\r\n   ● ID Alpha18 - Alpha Mammoth\r\n   ● ID Alpha19 - Alpha Megaloceros\r\n   ● ID Alpha20 - Alpha Megatherium\r\n   ● ID Alpha21 - Alpha Monkey\r\n   ● ID Alpha22 - Alpha Otter\r\n   ● ID Alpha23 - Alpha Pachy\r\n   ● ID Alpha24 - Alpha Paracer\r\n   ● ID Alpha25 - Alpha Parasaur\r\n   ● ID Alpha26 - Alpha Phiomia\r\n   ● ID Alpha27 - Alpha Ptera\r\n   ● ID Alpha28 - Alpha Pulmono\r\n   ● ID Alpha29 - Alpha Quetzal\r\n   ● ID Alpha30 - Alpha Rex\r\n   ● ID Alpha31 - Alpha Saber\r\n   ● ID Alpha32 - Alpha Sarco\r\n   ● ID Alpha33 - Alpha Spino\r\n   ● ID Alpha34 - Alpha Stego\r\n   ● ID Alpha35 - Alpha TerrorBird\r\n   ● ID Alpha36 - Alpha Therizi\r\n   ● ID Alpha37 - Alpha Thyla\r\n   ● ID Alpha38 - Alpha Trike\r\n   ● ID Alpha39 - Alpha Turtle\r\n   ● ID Alpha40 - Alpha WoollyRhin\r\n   ● ID Elec01 - Electric Allo\r\n   ● ID Elec02 - Electric Argent\r\n   ● ID Elec03 - Electric Basilo\r\n   ● ID Elec04 - Electric Cnidaria\r\n   ● ID Elec05 - Electric Diplo\r\n   ● ID Elec06 - Electric Direbear\r\n   ● ID Elec07 - Electric DodoRex\r\n   ● ID Elec08 - Electric Dolphin\r\n   ● ID Elec09 - Electric Electrophorus\r\n   ● ID Elec10 - Electric Eurypterid\r\n   ● ID Elec11 - Electric Griffin\r\n   ● ID Elec12 - Electric Liopleurodon\r\n   ● ID Elec13 - Electric Thyla\r\n   ● ID Elec14 - Electric Manta\r\n   ● ID Elec15 - Electric Megalodon\r\n   ● ID Elec16 - Electric Mosa\r\n   ● ID Elec17 - Electric Piranha\r\n   ● ID Elec18 - Electric Plesiosaur\r\n   ● ID Elec19 - Electric Rex\r\n   ● ID Elec20 - Electric Saber\r\n   ● ID Elec21 - Electric Thylacoleo\r\n   ● ID Elec22 - Electric Trilobite\r\n   ● ID Elec23 - Electric Tusoteuthis\r\n   ● ID Hydro01 - Hydro Allo\r\n   ● ID Hydro02 - Hydro Baryonyx\r\n   ● ID Hydro03 - Hydro Basilo\r\n   ● ID Hydro04 - Hydro Beaver\r\n   ● ID Hydro05 - Hydro Cnidaria\r\n   ● ID Hydro06 - Hydro Diplocaulus\r\n   ● ID Hydro07 - Hydro DodoRex\r\n   ● ID Hydro08 - Hydro Dunkleo\r\n   ● ID Hydro09 - Hydro Electrophorus\r\n   ● ID Hydro10 - Hydro Eurypterid\r\n   ● ID Hydro11 - Hydro Frog\r\n   ● ID Hydro12 - Hydro Kairuku\r\n   ● ID Hydro13 - Hydro Kapro\r\n   ● ID Hydro14 - Hydro Liopleurodon\r\n   ● ID Hydro15 - Hydro Manta\r\n   ● ID Hydro16 - Hydro Megalodon\r\n   ● ID Hydro17 - Hydro Mosa\r\n   ● ID Hydro18 - Hydro Otter\r\n   ● ID Hydro19 - Hydro Piranha\r\n   ● ID Hydro20 - Hydro Thylacoleo\r\n   ● ID Hydro21 - Hydro Plesiosaur\r\n   ● ID Hydro22 - Hydro Rex\r\n   ● ID Hydro23 - Hydro Sarco\r\n   ● ID Hydro24 - Hydro Spino\r\n   ● ID Hydro25 - Hydro Trilobite\r\n   ● ID Hydro26 - Hydro Turtle\r\n   ● ID Hydro27 - Hydro Tusoteuthis\r\n   ● ID Volca01 - Volcanic Allo\r\n   ● ID Volca02 - Volcanic Basilo\r\n   ● ID Volca03 - Volcanic Cnidaria\r\n   ● ID Volca04 - Volcanic Deathworm\r\n   ● ID Volca05 - Volcanic Diplo\r\n   ● ID Volca06 - Volcanic DodoRex\r\n   ● ID Volca07 - Volcanic Dolphin\r\n   ● ID Volca08 - Volcanic Dragon\r\n   ● ID Volca09 - Volcanic Dunkleo\r\n   ● ID Volca10 - Volcanic Electro\r\n   ● ID Volca11 - Volcanic Eurypterid\r\n   ● ID Volca12 - Volcanic Liopleurodon\r\n   ● ID Volca13 - Volcanic Manta\r\n   ● ID Volca14 - Volcanic Megalodon\r\n   ● ID Volca15 - Volcanic Mosa\r\n   ● ID Volca16 - Volcanic Piranha\r\n   ● ID Volca17 - Volcanic Plesiosaur\r\n   ● ID Volca18 - Volcanic Raptor\r\n   ● ID Volca19 - Volcanic Rex\r\n   ● ID Volca20 - Volcanic Spino\r\n   ● ID Volca21 - Volcanic Tapejara\r\n   ● ID Volca22 - Volcanic Trilobite\r\n   ● ID Volca23 - Volcanic Tusoteuthis\r\n   ● ID Fairy01 - Fairy Argentavis\r\n   ● ID Fairy02 - Fairy Doedic\r\n   ● ID Fairy03 - Fairy Jerboa\r\n   ● ID Fairy04 - Fairy Pegasus\r\n   ● ID Fairy05 - Fairy Wyvern\r\n   ● ID Shad01 - Shadow Arthro\r\n   ● ID Shad02 - Shadow Brood\r\n   ● ID Shad03 - Shadow Diplo\r\n   ● ID Shad04 - Shadow Golem\r\n   ● ID Shad05 - Shadow Gorilla\r\n   ● ID Shad06 - Shadow Turkey\r\n   ● ID Leg01 - Legendary Allo\r\n   ● ID Leg02 - Legendary Areneo\r\n   ● ID Leg03 - Legendary Baryonyx\r\n   ● ID Leg04 - Legendary Carno\r\n   ● ID Leg05 - Legendary Dilo \r\n   ● ID Leg06 - Legendary Indom\r\n   ● ID Leg07 - Legendary Kairuku\r\n   ● ID Leg08 - Legendary Kapro\r\n   ● ID Leg09 - Legendary Pachy\r\n   ● ID Leg10 - Legendary Ptero\r\n   ● ID Leg11 - Legendary Raptor\r\n   ● ID Leg12 - Legendary Sarco\r\n   ● ID Leg13 - Legendary Scorpion\r\n   ● ID Leg14 - Legendary Spino\r\n   ● ID Leg15 - Legendary Stego\r\n   ● ID Leg16 - Legendary Thorny\r\n   ● ID Leg17 - Legendary Trike\r\n   ● ID Leg18 - Legendary Wyvern\r\n   ● ID Myt01 - Mythic Anky\r\n   ● ID Myt02 - Mythic Argentavis\r\n   ● ID Myt03 - Mythic Beaver\r\n   ● ID Myt04 - Mythic Bigfoot\r\n   ● ID Myt05 - Mythic Doedic\r\n   ● ID Myt06 - Mythic Frog\r\n   ● ID Myt07 - Mythic Jerboa\r\n   ● ID Myt08 - Mythic Leech\r\n   ● ID Myt09 - Mythic Mammoth\r\n   ● ID Myt10 - Mythic Paracer\r\n   ● ID Myt11 - Mythic Ptero\r\n   ● ID Myt12 - Mythic Quetz\r\n   ● ID Myt13 - Mythic Sauropod\r\n   ● ID Myt14 - Mythic Stag\r\n   ● ID Myt15 - Mythic Stego\r\n   ● ID Myt16 - Mythic Tapejara\r\n   ● ID Myt17 - Mythic Therizino\r\n   ● ID Myt18 - Mythic Trike\r\n   ● ID Dem01 - Demonic Dilo\r\n   ● ID Dem02 - Demon Dodo\r\n   ● ID Dem03 - Demon Ferox\r\n   ● ID Dem04 - Demonic Gorilla\r\n   ● ID Dem05 - Demonic Reaper\r\n   ● ID Dem06 - Demonic Rhynio\r\n   ● ID Ang01 - Angelic Argent\r\n   ● ID Ang02 - Angelic Griffin\r\n   ● ID Ang03 - Angelic Manticore\r\n   ● ID Ang04 - Angelic Pegasus\r\n   ● ID Ang05 - Angelic Thylacoleo\r\n   ● ID Div01 - Divine Spino\r\n   ● ID Div02 - Divine Allosaure\r\n   ● ID Div03 - Divine Basilosaurus\r\n   ● ID Div04 - Divine Argentavis\r\n   ● ID Div05 - Divine SpineyLizard\r\n   ● ID Div06 - Divine Griffin\r\n   ● ID Dev01 - Devilsh Rex\r\n   ● ID Dev02 - Devilsh Equus\r\n   ● ID Dev03 - Devilsh Allosaure\r\n   ● ID Dev04 - Devilsh Thylacoleo\r\n   ● ID Dev05 - Devilsh Therizino\r\n   ● ID Dev06 - Devilsh Phoenix\r\n   ● ID Dev07 - Devilsh Equus\r\n   ● ID Cel01 - Celestial Gorilla\r\n   ● ID Cel02 - Celestial Gigant\r\n   ● ID Cel03 - Celestial Titanosaur\r\n   ● ID Cel04 - Celestial Wyvern\r\n   ● ID Cel05 - Celestial RockGolem\r\n   ● ID Cel06 - Celestial Rhynio\r\n   ● ID Aby01 - Abyssal DodoRex\r\n   ● ID Aby02 - Abyssal Drake\r\n   ● ID Aby03 - Abyssal SpiderL\r\n   ● ID Aby04 - Abyssal Manticore\r\n   ● ID Aby05 - Abyssal Carcha\r\n   ● ID Bio01 - Bionic Quetz\r\n   ● ID Bio02 - Bionic Rex\r\n   ● ID Bio03 - Bionic Trike\r\n   ● ID Bio04 - Bionic Mosa\r\n   ● ID War01 - Warden Rex\r\n   ● ID War02 - Warden Therizino\r\n   ● ID War03 - Warden Spino\r\n   ● ID War04 - Warden Spiney Lizard\r\n   ● ID Inf01 - Infected Dimorph\r\n   ● ID Inf02 - Infected Ptero\r\n   ● ID Inf03 - Infected Argent\r\n   ● ID Inf04- Infected Wyvern\r\n   ● ID Deat01 - Tier Boss Death Knight\r\n   ● ID Tier501 - Tier5 Dying Light\r\n   ● ID Tier502 - Tier5 Eternal Gorilla\r\n   ● ID Tier503 - Tier5 Charger emperor\r\n   ● ID Tier504 - Tier5 Tyrant Spino\r\n   ● ID Spi01 - Spirit Bronto\r\n   ● ID Spi02 - Spirit Carno\r\n   ● ID Spi03 - Spirit Dodo Rex\r\n   ● ID Spi04 - Spirit Gigant\r\n   ● ID Spi05 - Spirit Indom\r\n   ● ID Spi06 - Spirit Jerboa\r\n   ● ID Spi07 - Spirit Quetz\r\n   ● ID Spi08 - Spirit Raptor\r\n   ● ID Spi09 - Spirit Rex\r\n   ● ID Spi10 - Spirit Stego\r\n   ● ID Spi11 - Spirit Trike\r\n   ● ID Spi12 - Spirit Wyvern\r\n   ● ID Cha01 - Chaos Dodo Rex\r\n   ● ID Cha02 - Chaos Griffin\r\n   ● ID Cha03 - Chaos Indom\r\n   ● ID Cha04 - Chaos Rex\r\n   ● ID Cha05 - Chaos Rockdrake\r\n   ● ID Cha06 - Chaos Spino\r\n   ● ID Cha07 - Chaos Therizino\r\n   ● ID Cha08 - Chaos Thyla\r\n   ● ID Cha09 - Chaos Wyvern\r\n   ● ID Asc01 - Ascension Tier Dying Light"
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "<TextStyle.Red> Donation </>",
+				"imageurl": "https://images5.alphacoders.com/740/740577.png",
+				"content": [
+					{
+						"title": "<TextStyle.Blue> Donation </>",
+						"text": "  \r\n    \r\n By default, you start with 0 points and you have 30 points every 20 minutes.\r\n\r\n\r\n\r\n     Vip Stone     : 05 euros  1000 points 35 points every 20 min for 2 weeks.  VIP on discord. Icon Vip ingame.\r\n     Vip Bronze   : 10 euros  3000 points 40 points every 20 min for 1 month.  VIP on discord. Icon Vip ingame.\r\n     Vip Silver      : 20 euros  8000 points 45 points every 20 min for 1 month.  VIP on discord. Icon Vip ingame.\r\n     Vip Gold        : 30 euros 12000 points 50 points every 20 min for 1 month.  VIP on discord. Icon Vip ingame.\r\n     Vip Platinum : 50 euros 25000 points 60 points every 20 min for 1 month.  VIP on discord. Icon Vip ingame.\r\n     Vip God        : 100 euros 50000 points 80 points every 20 min for 2 months. VIP on discord. Icon Vip ingame. Works on all light ASA servers.\r\n\r\n\r\n\r\n     After a purchase wait 10 sec to get your VIP pack.\r\n     After a wipe you start Automatically with your Vip pack.\r\n     All donations allow to keep the server alive and to buy new plugins.\r\n"
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"text": "<TextStyle.Violet> Discord </>",
+				"url": "https://discord.gg/ck53jj2EB5"
+			},
+			{
+				"text": "<TextStyle.Yellow> Donate </>",
+				"url": "https://light.tip4serv.com/category/asa-pve-supreme"
+			},
+			{
+				"text": "<TextStyle.Blue> LootBox </>",
+				"url": "https://light.tip4serv.com/category/primal-descended"
+			}
+		],
+		"version": 2
+	}
+}
